@@ -7,7 +7,7 @@
 export const ADS = {
   // GERÇEK AdMob kimlikleri (Woodempire · Android)
   appIdAndroid: 'ca-app-pub-4446596500153010~6267475467',
-  rewardedAndroid: 'ca-app-pub-4446596500153010/1962378889', // Ödüllü reklam birimi "Odullu"
+  rewardedAndroid: 'ca-app-pub-4446596500153010/6447094351', // Ödüllü reklam birimi "Odullu2"
   interstitialAndroid: 'ca-app-pub-4446596500153010/3522872562', // Geçiş reklam birimi "Gecis"
   // Geçiş reklamı kuralları: yalnızca doğal aralarda, seyrek, yeni oyuncuya değil, ödüllüyle üst üste değil
   interstitial: { minGap: 240, minLevel: 5, minSession: 600, afterRewarded: 180 },

@@ -34,6 +34,6 @@ Not: Satın alma doğrulama sunucusu (`server/verify-purchase`) açılırsa bu f
 
 ## AdMob
 - Uygulama kimliği: `ca-app-pub-4446596500153010~6267475467` (android/app/src/main/res/values/strings.xml)
-- Ödüllü birim: `ca-app-pub-4446596500153010/1962378889`
+- Ödüllü birim: `ca-app-pub-4446596500153010/6447094351`
 - Geçiş birimi: `ca-app-pub-4446596500153010/3522872562` (src/config/monetization.js)
 - AdMob → Gizlilik ve mesajlaşma → GDPR mesajı oluştur (oyun UMP izin formunu kendisi açar).
