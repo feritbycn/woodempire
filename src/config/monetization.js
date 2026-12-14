@@ -17,7 +17,7 @@ export const ADS = {
 
 export const IAP = {
   // Satın alma doğrulama sunucusu (server/verify-purchase). Boşsa satın alma KAPALIDIR.
-  verifyUrl: '',
+  verifyUrl: 'https://wood-verify.ferit-bycn.workers.dev/verify',
   products: [
     { id: 'gold_small',   type: 'consumable',    title: 'Küçük Altın Paketi', gold: 100,  priceHint: '₺29,99' },
     { id: 'gold_medium',  type: 'consumable',    title: 'Orta Altın Paketi',  gold: 550,  priceHint: '₺119,99', tag: '+%10' },
